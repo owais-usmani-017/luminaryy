@@ -1,9 +1,4 @@
-/* ============================================
-   LUMINARY — style.css  v2.0
-   Dark neon theme · Plus Jakarta Sans + Fraunces
-   ============================================ */
 
-/* ── VARIABLES ─────────────────────────────── */
 :root {
   --clr-bg:       #08080f;
   --clr-surface:  #0f0f1a;
@@ -33,7 +28,6 @@
   --t: 0.28s cubic-bezier(0.4,0,0.2,1);
 }
 
-/* ── RESET ──────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; font-size: 16px; }
 
@@ -51,7 +45,6 @@ a { text-decoration: none; color: inherit; }
 ul { list-style: none; }
 em { font-style: italic; }
 
-/* ── CONTAINER ──────────────────────────────── */
 .container {
   width: 100%;
   max-width: 1140px;
@@ -59,7 +52,6 @@ em { font-style: italic; }
   padding: 0 clamp(1.25rem, 5vw, 2.5rem);
 }
 
-/* ── TYPOGRAPHY BASE ────────────────────────── */
 h1, h2, h3, h4 {
   font-family: var(--font-display);
   font-weight: 900;
@@ -76,7 +68,6 @@ p {
   font-size: 1rem;
 }
 
-/* ── BUTTONS ────────────────────────────────── */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -137,7 +128,6 @@ p {
 .btn-lg { padding: .9rem 2.4rem; font-size: 1rem; }
 .btn-full { width: 100%; }
 
-/* ── EYEBROW ────────────────────────────────── */
 .section-eyebrow {
   display: flex;
   align-items: center;
@@ -174,9 +164,6 @@ p {
 }
 .section-heading.centered { text-align: center; }
 
-/* ════════════════════════════════════════════
-   HEADER
-   ════════════════════════════════════════════ */
 .site-header {
   position: sticky;
   top: 0;
@@ -225,9 +212,6 @@ p {
 .nav-link:hover { color: var(--clr-text); background: rgba(255,255,255,.05); }
 .nav-link.active { color: var(--clr-neon); background: rgba(168,85,247,.1); }
 
-/* ════════════════════════════════════════════
-   HERO
-   ════════════════════════════════════════════ */
 .hero {
   position: relative;
   min-height: calc(100svh - 68px);
@@ -237,7 +221,6 @@ p {
   overflow: hidden;
 }
 
-/* Grid background */
 .hero-grid-bg {
   position: absolute;
   inset: 0;
@@ -248,7 +231,6 @@ p {
   mask-image: radial-gradient(ellipse 80% 70% at 50% 50%, black 30%, transparent 80%);
 }
 
-/* Orbs */
 .orb {
   position: absolute;
   border-radius: 50%;
@@ -389,9 +371,7 @@ p {
   to   { opacity: 1; transform: translateY(0); }
 }
 
-/* ════════════════════════════════════════════
-   SERVICES SECTION
-   ════════════════════════════════════════════ */
+
 .services-section {
   padding: clamp(4rem, 8vw, 7rem) 0;
   background: var(--clr-surface);
@@ -450,9 +430,7 @@ p {
   margin-top: .1rem;
 }
 
-/* ════════════════════════════════════════════
-   TICKER
-   ════════════════════════════════════════════ */
+
 .ticker {
   padding: 1.1rem 0;
   background: var(--clr-neon);
@@ -481,9 +459,6 @@ p {
   to   { transform: translateX(-50%); }
 }
 
-/* ════════════════════════════════════════════
-   CTA SECTION
-   ════════════════════════════════════════════ */
 .cta-section {
   padding: clamp(4rem, 8vw, 7rem) 0;
 }
@@ -531,9 +506,6 @@ p {
 }
 .cta-heading em { font-style: italic; color: var(--clr-neon); }
 
-/* ════════════════════════════════════════════
-   FOOTER
-   ════════════════════════════════════════════ */
 .site-footer {
   background: var(--clr-surface);
   border-top: 1px solid var(--clr-border);
@@ -570,9 +542,7 @@ p {
   letter-spacing: .02em;
 }
 
-/* ════════════════════════════════════════════
-   PAGE HERO (About / Contact)
-   ════════════════════════════════════════════ */
+
 .page-hero {
   position: relative;
   padding: clamp(4rem, 9vw, 7rem) 0 clamp(3rem, 7vw, 5.5rem);
@@ -590,9 +560,6 @@ p {
 }
 .page-hero-title em { font-style: italic; color: var(--clr-neon); }
 
-/* ════════════════════════════════════════════
-   BIO SECTION
-   ════════════════════════════════════════════ */
 .bio-section {
   padding: clamp(4rem, 8vw, 6rem) 0;
   background: var(--clr-surface);
@@ -693,9 +660,7 @@ p {
   margin-top: .3rem;
 }
 
-/* ════════════════════════════════════════════
-   SKILL CARDS
-   ════════════════════════════════════════════ */
+
 .skills-section {
   padding: clamp(4rem, 8vw, 7rem) 0;
 }
@@ -758,9 +723,7 @@ p {
   letter-spacing: .02em;
 }
 
-/* ════════════════════════════════════════════
-   VALUES
-   ════════════════════════════════════════════ */
+
 .values-section {
   padding: clamp(4rem, 8vw, 6rem) 0;
   background: var(--clr-surface);
@@ -799,9 +762,7 @@ p {
 }
 .value-text p { font-size: .9rem; }
 
-/* ════════════════════════════════════════════
-   CONTACT SECTION
-   ════════════════════════════════════════════ */
+
 .contact-section {
   padding: clamp(3.5rem, 7vw, 6rem) 0 clamp(4rem, 8vw, 7rem);
 }
@@ -889,7 +850,6 @@ p {
   transform: translateY(-2px);
 }
 
-/* FORM */
 .contact-form-wrap {
   background: var(--clr-card);
   border-radius: var(--r-xl);
@@ -940,11 +900,8 @@ p {
   box-shadow: 0 0 0 3px rgba(168,85,247,.15);
 }
 
-/* ════════════════════════════════════════════
-   RESPONSIVE
-   ════════════════════════════════════════════ */
 
-/* Tablet */
+
 @media (max-width: 900px) {
   .services-grid { grid-template-columns: 1fr; }
 
@@ -963,7 +920,6 @@ p {
   .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
 }
 
-/* Mobile */
 @media (max-width: 640px) {
   .header-inner {
     height: auto;
@@ -1006,7 +962,6 @@ p {
   .cta-heading { font-size: clamp(1.8rem, 8vw, 3rem); }
 }
 
-/* Very small */
 @media (max-width: 380px) {
   .hero-title { font-size: 2.6rem; }
   .hero-badge { font-size: .72rem; }
